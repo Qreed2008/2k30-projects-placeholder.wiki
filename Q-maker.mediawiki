@@ -2,6 +2,7 @@ A game that is essentially Mario Maker but every little thing can be changed
 
 ----------------
 
+==Title Screen==
 Starting with the title screen, there would be 4 types when you hit "Edit":
 *Traditional
 *Musical Auto-Mario (forgot how to spell that one word)
