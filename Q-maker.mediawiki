@@ -10,5 +10,5 @@ Starting with the title screen, there would be 4 types when you hit "Edit":
 And the custom additions for each, respectively:
 *A dialogue box pops up at the start asking what theme you're going for and sometimes tries to auto-generate some things to make it better.
 *Automatic level generator after you choose a song, you can assign point values (you can also choose an amount of 1-UPs) to enemies instead of just regular point values, and that one block that makes you go really fast.
-*Glitch contraptions can be identified automatically and grouped as "contraptions" and have custom settings, there's also some pre-made pixel art (some animated)
-*Everything that the other ones have
+*Glitch contraptions can be identified automatically (via certain objects in a certain formation) and those objects are grouped as "contraptions" and have custom settings (you can also get them from a menu of "contraptions"), there's also some pre-made pixel art (some animated)
+*Everything that the other ones have, minus the auto-generators
